@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="no">
+<head id="general">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="/styles/global_styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protokoller</title>
+    <style>
+        :root {
+            --primary: #2f4d8a;
+            --accent: #4c6fbf;
+            --bg: #f4f6fb;
+            --card: #ffffff;
+            --border: #dfe5f2;
+            --text: #1e2637;
+            --muted: #5b6478;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            min-height: 100vh;
+        }
+
+        header.site-header {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: #fff;
+            padding: 2.2rem 1.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 2px 12px rgba(47, 77, 138, 0.25);
+        }
+
+        header.site-header h1 {
+            font-size: 1.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        header.site-header p {
+            margin-top: 0.4rem;
+            opacity: 0.85;
+            font-size: 0.95rem;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+            display: grid;
+            gap: 2.5rem;
+        }
+
+        section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.6rem 1.6rem 1.4rem;
+            box-shadow: 0 4px 18px rgba(30, 38, 55, 0.06);
+        }
+
+        section h2 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            padding-bottom: 0.6rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        ul.documents {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 0.8rem;
+        }
+
+        a.document {
+            display: block;
+            text-decoration: none;
+            color: var(--text);
+            background: #f8faff;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 0.8rem 1rem;
+            font-weight: 600;
+            font-size: 0.92rem;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        a.document::before {
+            content: "📄 ";
+            margin-right: 0.35rem;
+        }
+
+        a.document .date {
+            display: block;
+            font-weight: 400;
+            font-size: 0.8rem;
+            color: var(--muted);
+            margin-top: 0.15rem;
+        }
+
+        a.document:hover,
+        a.document:focus-visible {
+            transform: translateY(-2px);
+            border-color: var(--accent);
+            box-shadow: 0 6px 14px rgba(76, 111, 191, 0.18);
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.82rem;
+            padding: 1.5rem 1rem 2.5rem;
+        }
+
+        @media (max-width: 480px) {
+            header.site-header h1 { font-size: 1.5rem; }
+            section { padding: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <h1>Protokoller</h1>
+        <p>Styremøter og årsmøter for 2026–2027</p>
+    </header>
+
+    <main>
+        <section class="styremoter">
+            <h2>Styremøter</h2>
+            <ul class="documents">
+                <li><a class="document" href="./docs/styremoter/2026-2027/Styremøte_1_vvil_210126.pdf">Styremøte 1 <span class="date">21.01.2026</span></a></li>
+                <li><a class="document" href="./docs/styremoter/2026-2027/Styremøte 2_250226.pdf">Styremøte 2 <span class="date">25.02.2026</span></a></li>
+                <li><a class="document" href="./docs/styremoter/2026-2027/Styremøte_3_080426.pdf">Styremøte 3 <span class="date">08.04.2026</span></a></li>
+                <li><a class="document" href="./docs/styremoter/2026-2027/Styremøte 4_030626.pdf">Styremøte 4 <span class="date">03.06.2026</span></a></li>
+                <li><a class="document" href="./docs/styremoter/2026-2027/Styremøte 5_230926.pdf">Styremøte 5 <span class="date">23.09.2026</span></a></li>
+            </ul>
+        </section>
+
+        <section class="aarsmoter">
+            <h2>Årsmøtet</h2>
+            <ul class="documents">
+                <li><a class="document" href="./docs/aarsmoter/protokoll-fra-arsmote-vvil-2026 (1).pdf">Årsmøtet 2026</a></li>
+                <li><a class="document" href="./docs/aarsmoter/Protokoll Årsmøte 2025 - Signert.pdf">Årsmøtet 2025</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        © VVIL — Protokollarkiv
+    </footer>
+</body>
+</html>
