@@ -73,6 +73,7 @@ async function initializeMenu() {
 
         accordion.addEventListener("click", () => {
             showOnlyAccordion(openAccordion === accordion ? null : accordion);
+            sessionStorage.setItem("accordions", openAccordion?.id || "");
         });
     }
 
