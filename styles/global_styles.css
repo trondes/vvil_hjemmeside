@@ -176,7 +176,7 @@ body {
 .member-div p:nth-child(1) {
   font-weight: bold;
   font-size: 16px;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .member-div p:nth-child(2) {
